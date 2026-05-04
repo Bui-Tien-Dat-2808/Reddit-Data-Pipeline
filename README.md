@@ -163,16 +163,3 @@ Superset connection example:
 ```text
 postgresql+psycopg2://reddit:reddit@postgres:5432/reddit_dw
 ```
-
-## Notes for CV
-
-This project demonstrates:
-
-- API ingestion with incremental strategy
-- Data lake layering with MinIO
-- Distributed transformation with PySpark
-- Warehouse loading with JDBC
-- Analytics modeling with dbt
-- Workflow orchestration with Airflow
-- BI integration with Superset
-- Clean Architecture for maintainable data platforms
