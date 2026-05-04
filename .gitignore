@@ -1,0 +1,11 @@
+.env
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+.venv/
+venv/
+logs/
+data/raw/*.json
+data/processed/
+dbt/target/
+dbt/dbt_packages/

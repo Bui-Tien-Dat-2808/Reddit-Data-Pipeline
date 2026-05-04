@@ -1,0 +1,21 @@
+name: "reddit_pipeline"
+version: "1.0.0"
+config-version: 2
+
+profile: "reddit_pipeline"
+
+model-paths: ["models"]
+seed-paths: ["seeds"]
+target-path: "target"
+clean-targets:
+  - "target"
+  - "dbt_packages"
+
+models:
+  reddit_pipeline:
+    staging:
+      +materialized: view
+      +schema: staging
+    marts:
+      +materialized: table
+      +schema: analytics
